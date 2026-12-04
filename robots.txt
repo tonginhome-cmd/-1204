@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# 배포 후 공개 주소가 정해지면 아래 줄의 [배포 후 입력]을 바꿔 주세요.
+Sitemap: [배포 후 입력]/sitemap.xml
